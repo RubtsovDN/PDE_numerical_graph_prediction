@@ -24,8 +24,8 @@ Abstract
 
 В данной работе модель обучается предсказывать по выборке вычислительный граф физического уравнения, которому эти данные удовлетворяют. Для этого используются римановы нейросети, учитывающие геометрию структуры данных.
 
-[Ноутбук](https://github.com/RubtsovDN/PDE_numerical_graph_prediction/blob/master/src/lab4_riemannian_pde.ipynb)
+`Ноутбук <https://github.com/RubtsovDN/PDE_numerical_graph_prediction/blob/master/src/lab4_riemannian_pde.ipynb>`_
 
-[Презентация](https://github.com/RubtsovDN/PDE_numerical_graph_prediction/blob/master/slides/lab4_riemannian_pde.pdf)
+`Презентация <https://github.com/RubtsovDN/PDE_numerical_graph_prediction/blob/master/slides/lab4_riemannian_pde.pdf>`_
 
 
